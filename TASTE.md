@@ -10,13 +10,14 @@ This file guides any AI agent or person in designing UI that fits the product it
    - **Design canvas:** somewhere to draw screens, such as [pen.dev](https://pen.dev), Figma or a canvas built into your app.
    - **Screenshots:** a way to look at your own work.
    - **Browser:** a way to study real sites and measure them.
-   - **Images:** a way to generate or find pictures.
+   - **Images:** a way to find real photos, such as Unsplash, and a way to make pictures.
    - **Project files:** existing designs, logos, fonts, colours and icons.
    - **Question form:** a way to ask questions with answers to pick from, such as `AskUserQuestion`.
+   - **Skills:** instructions other people wrote for one kind of job, such as design research, fonts or colour. See "Use the skills you have" below.
    - **Anything else** that could help with this job.
 2. **Use the right tool first.** For every job, use the tool made for it if you have one that works. If you don't, or it fails, do the job the basic way in the table below.
 3. Tell the person only if something you need is missing. If there is no design canvas, ask how they want to see the design. Never claim to have checked something you had no tool to check.
-4. Get the brief and agree the direction, as described in "Before you design".
+4. Get the brief, find inspiration and agree the direction, as described in "Before you design".
 5. Once the person approves, design on the canvas you have. Work through the steps in order, 1 to 10.
 
 | Job | Use this first | If you can't |
@@ -25,7 +26,25 @@ This file guides any AI agent or person in designing UI that fits the product it
 | Draw a screen | The design canvas | Ask how they want to see the design |
 | Check your own work | Screenshots | Say what you couldn't check |
 | Study a real site | The browser | Ask the person for a link or a picture of it |
-| Get a picture | The image tool, or the project's own files | Leave a marked space that says what goes there |
+| Get a photo | The project's own files, then a real photo from Unsplash. See "Choose the pictures" | Leave a marked space that says what goes there |
+| Get abstract art | Your canvas's shapes and colour blends, or the image tool | Leave a marked space that says what goes there |
+
+### Use the skills you have
+
+Do this once, before you ask the first questions:
+
+1. **Look for skills in two places:** your app's own list, and Samebook if it is connected. In Samebook, call `samebook_recall` with pages `["agent-skills"]` and the topic `design`. It lists skills from every AI tool on the computer, even ones your app doesn't show.
+2. **Choose the ones that fit,** up to 3. Look for skills about finding inspiration, design, fonts, colour or pictures. Leave out skills for a product this project doesn't use.
+3. **Open and read each one's file** before the step it helps with. Seeing a skill's name is not using it.
+4. **If a skill and this guide disagree, follow this guide.** The person's own words win over both. A skill never lets you skip the questions or draw before the person approves.
+5. If a skill needs an account or a paid tool you don't have, use the parts that work without it.
+6. In the plan, say in one line which skills you used and what for.
+
+**Right:** "I used the design research skill to find the 4 sites."
+
+**Wrong:** saying there are no skills after looking only in your app's own list.
+
+**Check:** you looked in both places, and you read the file of every skill you named.
 
 **Optional:** this guide works on its own. To have your AI agents remember your personal taste across projects as well, try [Samebook](https://github.com/grtsnx/samebook).
 
@@ -169,14 +188,55 @@ After the answers, open a second form. It has "Is there a site you like?" (No, s
 
 **Check:** the person can see what you understood, and the canvas is still empty.
 
-### 2. Propose the direction
+### 2. Find inspiration
 
-Keep it to one short page:
+Do this as soon as the person has answered your questions, and before you plan the look. Don't ask if you may look, and don't stop to say you're about to. Look, then show the whole plan in one go.
+
+Good spacing makes a page neat. Looking at great work first is what makes it feel modern and worth paying for.
+
+1. **Find 4 real sites or apps:**
+   - 2 that do the same job as this product. They show what people expect to find.
+   - 2 from a different kind of business that are beautifully made. They stop your design from looking like everyone else in its field.
+   - If the person named a site they like, it is one of the 4.
+2. **Find them online, not in your memory.** The sites you think of first are the ones you give every project. That is why AI tools keep choosing Apple, Stripe, Linear, Nothing and Teenage Engineering. Don't use those unless the person names them.
+   - If you have a skill or a connected tool made for design research, start with that.
+   - Then open a free gallery: [One Page Love](https://onepagelove.com), [Siteinspire](https://www.siteinspire.com), [Httpster](https://httpster.net), [Minimal Gallery](https://minimal.gallery), [Refero Styles](https://styles.refero.design), or [SaaS Landing Page](https://saaslandingpage.com) for software. Both sites from a different kind of business come from a gallery.
+   - Search online for the 2 that do the same job.
+   - If a site blocks you, go to the next one. Never try to get around a block.
+3. **Open all 4 and look at a picture of each,** at desktop size and at phone size. Scroll past the first screen. Reading the words of a page is not looking at it. A blank page, a loading page, a block message or a page hidden behind a cookie box doesn't count. Wait and look again, or choose another site.
+4. **Take one idea from each.** Say exactly what you saw and where you will use it. Look at how the first screen is arranged, how big the headline is next to the text, how pictures are cut and placed, how much colour there is, and what you still remember a minute later.
+5. **Mix them.** Take no more than one idea from any one site. Never copy a site's words, pictures, logo, exact colours or whole layout.
+
+The person's own logo, colours and font always win over an idea from another site.
+
+Put what you found in the plan, so the person sees it before you draw. Show the pictures if your app can. If it can't, give the links.
+
+| Site | Where I found it | Sizes I looked at | What I saw | Where I'll use it |
+|---|---|---|---|---|
+| (name and link) | (gallery or search) | Desktop and phone | The headline sits on top of one huge photo that fills the screen | The home page, with a photo of our own product |
+
+If you only saw one size, or only the first screen, that site doesn't count yet. Go back and look at the rest, or choose another site.
+
+**If you have no design canvas,** still find inspiration and show the whole plan. You only need the canvas once the person says yes. Mention it in one line at the end of the plan.
+
+**If you have no way to look at sites,** say so, and ask the person for a link or a picture of something they like. Never describe a site you didn't open.
+
+**Right:** "The product photo runs off the right edge of the screen, so it feels huge. I'll do that with the bouquet on the home page."
+
+**Wrong:** "Inspired by Apple: clean, modern and premium." It names no real thing, so nobody can draw it.
+
+**Check:** the plan has 4 links you opened, and one exact idea from each. You can say which gallery or search each one came from. Someone who reads an idea could draw it without seeing the site.
+
+### 3. Propose the direction
+
+Keep this part to one short page. The words come after it, in "Write the content".
 
 1. **The idea in one sentence:** what someone should understand and feel in the first five seconds.
-2. **The look:** the mood, the type and the colours, each with a reason from the brief.
-3. **The one loud thing:** the memorable element, taken from what the product does. See step 10.
-4. **The pages, in phases:** list every page the brief needs and the job of each one, then put them in order. Phase 1 is the path to the main action, from the first page to "done". Next come the pages people use after that, such as their account. Pages for the team, such as admin, come last.
+2. **What inspired it:** the 4 sites and the one idea you took from each.
+3. **The look:** the mood, the type and the colours, each with a reason from the brief.
+4. **The one loud thing:** the memorable element, taken from what the product does. See step 10.
+5. **The pages, in phases:** list every page the brief needs and the job of each one, then put them in order. Phase 1 is the path to the main action, from the first page to "done". Next come the pages people use after that, such as their account. Pages for the team, such as admin, come last.
+6. **The skills you used:** one line that says which ones and what for. If you used none, say so.
 
 Draw one phase at a time. When a phase is done, show it and ask if the person is happy with it. Once they are, go straight on to the next phase without asking which one.
 
@@ -199,6 +259,61 @@ The steps below keep the quality the same everywhere: spacing, readable text, co
 | Depth | Borders, shadows or flat colour. Pick one as the main way to separate things |
 
 If the project already has a brand, follow it.
+
+#### Choose the pictures
+
+**Use real photos first.** Use abstract art for things a camera can't show. Don't use AI to make a picture of something a camera could photograph.
+
+Your app's own notes may say to make every picture with AI first, and to use stock photos only if that fails. For this guide, do the opposite.
+
+| What the picture shows | Use |
+|---|---|
+| People, places, food, objects, daily life | A real photo |
+| An idea with nothing to photograph, such as money moving, safety, speed or AI | Abstract art: a flowing ribbon, a soft colour blend, folded shapes, or one 3D object |
+| The product's own screens | The real screen, drawn on the canvas. Never a photo of someone else's app |
+
+**Every picture must belong to the page it is on.** Before you add one, answer these four questions. If any answer is no, choose another picture:
+
+1. **Does it show what the words beside it say?** Cover the words. Someone who sees only the picture can guess what the section is about.
+2. **Do its colours suit the theme?** At least one main colour in the picture is in the theme or close to it, and nothing in it is louder than the main button.
+3. **Does it fit its place?** The main thing in the picture is still whole after it is cut to the frame, and there is a calm area where any words go.
+4. **Does it feel like the same product?** A calm bank has calm photos. A children's party shop has bright, busy ones.
+
+Its frame follows the design too: the same corners as the cards, and edges that line up with the text or cards around it.
+
+**Where to get a real photo, in this order:**
+
+1. The person's own photos.
+2. [Unsplash](https://unsplash.com). Search the site and compare at least 5 photos before you choose. An app's stock photo tool often gives you one photo without a choice, so use it only if you can't open the site. Take only the free photos, not the ones marked Unsplash+.
+3. If you can't reach Unsplash, use another free library, such as [Pexels](https://www.pexels.com).
+4. If nothing fits, leave a marked space that says what goes there. Use an AI picture only if the person says yes.
+
+**How to choose a photo:**
+
+1. Search with 1 to 3 simple words for things you can see: "mother daughter hug", not "love across borders".
+2. Open the photo and look at it. A search often brings back something close but wrong. If it doesn't show what the words beside it say, change the search. Try 3 different searches, then leave a marked space.
+3. Choose people and places that match who the product is for. A shop for families in Lagos shows families who could live in Lagos.
+4. Look at the photo inside its frame. Faces are whole, and no words cover a face. Everyone looks respected, and children are fully dressed.
+5. Put all the photos of a page side by side. They have similar light and colour, as if one person took them. Change any that stand out.
+6. Use each photo once in the whole project.
+7. Never use a stock photo as a real customer, a team member or a product that is for sale. Mark it as a placeholder until the person sends the real one.
+8. Give the person a list of the links, so they can find each photo again.
+
+**How to make abstract art:**
+
+1. Start from what the product does. Sound can be a wave, and saving a little each day can be layers that build up.
+2. Take the colours from the project's own theme.
+3. Use one kind of abstract art in the whole project. Show it big once, then small in other places.
+4. Look at it alone, without the words. If you can't tell what it is meant to be, make it simpler or take it out.
+5. Keep it away from the words, or behind them only where it is calm and the text is still easy to read.
+
+In the plan, say which parts get photos, which get abstract art, and why.
+
+**Right:** a school fees app has real photos of parents and children, and a strip of exercise-book paper in the logo's blue that shows the money's trip.
+
+**Wrong:** an AI picture of a smiling family, a glowing robot for "smart", a nice photo of mountains on a page about school fees, or purple blobs that have nothing to do with the product.
+
+**Check:** point at each picture. You can say where the photo came from, or what the abstract art stands for. If you can't, change it.
 
 #### Make the theme from the logo
 
@@ -248,11 +363,47 @@ Don't use any of these unless the person or their brand asks for it. Start from 
 
 **Check:** put another company's name on the plan. If the look still fits, choose again.
 
-### 3. Write the content
+### 4. Write the content
 
 Write the real words before drawing: headlines, supporting text, button labels and what each section says. Don't use lorem ipsum. The content decides the layout, not the other way round.
 
-### 4. Get approval
+In the plan, show the words of the first page in full. For every other page, show its heading, its main button and one line about what is on it. Write the rest before you draw that page.
+
+#### Write words that pull people in
+
+1. **Start with what the person feels, then answer it.** Say the worry or the wish in a few words, then what changes. "They're far away" is the feeling. "Your gift won't be" is the answer.
+2. **Keep headings short.** The hero heading has 4 to 10 words. Every other heading has 2 to 6.
+3. **Talk to one person.** Use "you" and "your". Talk about their life, not about the company.
+4. **Use words people say out loud.** Leave out "seamless", "unlock", "elevate", "effortless", "revolutionary", "next-level" and "solutions".
+5. **Let the heading pull and the text under it explain.** The text says exactly what the product does, in 1 or 2 short sentences, so nobody has to guess.
+6. **Make each heading lead to the next.** Read only the headings, from top to bottom. They tell one small story: what it is, how it works, why to trust it, what to do now.
+7. **A button says what happens next:** "Find a gift", not "Submit" or "Learn more".
+8. **Write 5 hero headings and use the best one.** The first one you think of is usually the one everybody uses.
+9. **Only say what is true.** No made-up numbers, no fake hurry, no promise the product can't keep.
+
+#### No punctuation in headings
+
+This covers the hero heading, section headings, card titles and the headings of pop-ups and empty pages.
+
+- Leave out full stops, commas, question marks, exclamation marks, colons and dashes.
+- Keep the apostrophe inside a word, such as "won't". Without it, the word is spelled wrong. Keep marks that are part of a name, a price or a number, such as "24.99".
+- If a heading has two parts, put each part on its own line. On a phone too.
+- If a heading is hard to understand without its marks, write it again with fewer words.
+- Normal text, buttons, form labels and the questions in a list of questions keep their normal marks.
+
+| Wrong | Right |
+|---|---|
+| They're far away. Your gift won't be. | They're far away (new line) Your gift won't be |
+| Who is it for? | Who is it for |
+| Fast, safe, simple! | There before the candles go out |
+
+**Right:** "They're far away", then "Your gift won't be" on the next line. Under it: "Pick a gift, and we'll take it to someone you love in another country."
+
+**Wrong:** "Seamless global gifting solutions." It could be any company, nobody talks like that, and it ends with a full stop.
+
+**Check:** read the heading out loud to someone who has never heard of the product. They want to know more, and the next line tells them what it is. Then put another company's name on it. If it still fits, write it again. Last, look at every heading: the only mark left is an apostrophe inside a word, or one that belongs to a name, a price or a number.
+
+### 5. Get approval
 
 Show the direction and the content, and ask if the person is happy with them. Change them until the person approves. Then start step 1.
 
@@ -377,6 +528,76 @@ Header, hero, features, pricing, questions and footer.
 3. Cards show a real piece of the product, not an icon with a paragraph.
 4. Hairline 1px dividers can structure a page instead of boxes.
 
+### Balance the layout
+
+1. **Each section has one main thing.** It takes up more room than anything else there, about 60% of the width next to 40%.
+2. **Balance big with empty.** Put a large picture on one side, and a few words with room around them on the other. Don't fill the empty side.
+3. **Change the shape as the page goes down.** For example: words beside a picture, then a row of cards, then one wide picture. Swap sides the next time words sit beside a picture.
+4. **Things in one row line up.** Cards in a row have the same height, and their titles start on the same line.
+5. **Make people want to keep going.** On the first screen, let the top of the next section show. Give each section one thing worth stopping for, such as a great photo, a real piece of the product or a small movement. Never use tricks, such as fake countdowns, fake "3 people are looking", or hiding the way out.
+
+**Right:** a photo on 60% of the width, with a heading, two lines and a button beside it. The next section is three equal cards.
+
+**Wrong:** five sections in a row that all have a centred heading over three cards.
+
+**Check:** make the page very small, so you can't read it. You can still point to the main thing in each section, and no two sections next to each other have the same shape.
+
+### Carousels
+
+A carousel is a row of cards that moves sideways.
+
+| What you have | Use |
+|---|---|
+| 5 or more things of the same kind to look through, such as gifts, stories or photos | A carousel |
+| 3 or 4 cards that fit side by side on desktop | A normal row on desktop. On a phone, stack them, or use a carousel if stacking makes a very long page |
+| Something everyone must see, such as the main message, prices or the main button | Never a carousel. Many people never see the second card |
+| Things people need to compare, such as plans | A table or cards side by side |
+| Steps that go in order | A list, so all the steps show at once |
+| Partner logos | A still row, or a slow strip that takes 30 seconds or more to go round |
+
+1. Never put a carousel in the hero.
+2. It moves only when the person moves it. The slow logo strip is the one thing that may move by itself, and it needs a way to pause.
+3. Show 40 to 80px of the next card at the edge, so people can see there is more.
+4. Each card stops neatly in place, lined up with the left edge of the page.
+5. On desktop, add back and next buttons. On a phone, people swipe, and any buttons are at least 44px.
+6. Use at most 2 carousels on a page, and never one straight after another.
+7. If there are more than 8 cards, show the first 8 and a "See all" link to a full page.
+
+**Right:** 8 gifts in a row, with part of the fifth one showing at the edge, back and next buttons, and "See all gifts".
+
+**Wrong:** a hero with 4 big slides that change every 3 seconds.
+
+**Check:** cover every card except the first. The person can still understand the page and do the main action.
+
+### Videos
+
+Use a video only when movement explains something a picture can't.
+
+| What you want to show | Use |
+|---|---|
+| How the product works, step by step | A video of 30 to 90 seconds that the person starts |
+| One small action, such as dragging a card | A silent loop of 3 to 8 seconds |
+| A place, a mood, or how something is made | One silent loop of 5 to 15 seconds, once in the whole site |
+| A real customer telling their story | A video that the person starts, with a photo of them first |
+| Anything a photo shows just as well | A photo |
+
+1. A video never plays with sound by itself.
+2. Every video has a still picture that shows first. The page must look finished with only that picture, because some phones don't play videos by themselves.
+3. Anything that moves by itself for more than 5 seconds has a pause button people can see.
+4. A video with talking has captions.
+5. Don't put words on top of a moving video unless that area stays calm and the text is easy to read the whole time.
+6. Play only one video at a time.
+7. People who turned on reduced motion see the still picture.
+8. Use a real video from the person, or a free one that fits the four questions in "Choose the pictures". If there isn't one, draw the still picture with a play button and say what the video will show. Never pretend a video exists.
+
+In the plan, say where there is a carousel or a video, and why. If there is none, that is fine. Many great pages have neither.
+
+**Right:** a 6-second silent loop of a photo being printed on a mug, next to "Add your own photo".
+
+**Wrong:** a full-screen video of people laughing in an office, behind the headline.
+
+**Check:** replace the video with its still picture. If nothing is lost, use the picture.
+
 ## Step 6. Pages
 
 1. One primary button per view.
@@ -412,8 +633,31 @@ Also:
 
 ## Step 8. Phone and other states
 
-1. Check at 375, 768, 1024 and 1440px. Text columns never fall below 200px: stack them instead.
+1. Draw every page at 390px and 1440px. If something changes shape in between, also show it at 768px. A page isn't done until its phone size is drawn. Once it is built, check it at 375, 768, 1024 and 1440px. Text columns never fall below 200px: stack them instead.
 2. Every screen also needs: empty, loading, error, long-text and no-permission states, designed with the same care as the main one.
+
+### How a page changes with the screen
+
+| Part | Desktop, 1024px and up | Tablet, 768 to 1023px | Phone, under 768px |
+|---|---|---|---|
+| Words beside a picture | Side by side | Side by side, or stacked if the text falls below 300px | Stacked, words first |
+| Row of 3 or 4 cards | 3 or 4 in a row | 2 in a row | 1 in a row, or a carousel |
+| Carousel | 3 or 4 cards and part of the next | 2 cards and part of the next | 1 card and part of the next |
+| Menu | All the words in the top bar | A menu button if the words don't fit | A menu button. The main button stays visible |
+| Wide photo | Wide | Wide | Taller, cut again so the main thing stays whole |
+| Table | Full table | Full table, or fewer columns | One card for each row |
+| Main button | As wide as its words | As wide as its words | Full width |
+
+1. Nothing goes off the side of the screen, except the next card of a carousel.
+2. On a phone, the heading and the main button show without scrolling.
+3. Nothing works only when a mouse is over it. Phones have no mouse.
+4. Don't just shrink the desktop page. If a part isn't needed on a phone, take it out.
+
+**Right:** four cards in a row on desktop, two and two on a tablet, one under another on a phone.
+
+**Wrong:** the desktop page made smaller, with 9px text and four thin cards.
+
+**Check:** put the sizes side by side. They have the same words in the same order, and the same main thing stands out.
 
 ## Step 9. Motion
 
@@ -421,8 +665,35 @@ Also:
 2. Hover and press: 150ms. Menus: 200ms. Modals, sheets and drawers: 250 to 350ms.
 3. Ease out on entry, for example `cubic-bezier(0.2, 0.8, 0.2, 1)`. Exits are faster than entries.
 4. Actions repeated all day get little or no animation.
-5. Smooth scroll and 3D are for marketing pages only. Never take over the scroll.
+5. Smooth scroll and 3D are for marketing pages only. Never take over the scroll: the page always moves at the speed of the person's hand.
 6. Respect reduced-motion settings.
+
+### A story that moves as you scroll
+
+One object stays on the screen while the person scrolls. Scrolling moves it, turns it or opens it, and the words change with it.
+
+| What you are designing | Use a scroll story |
+|---|---|
+| The home page or launch page of a product with a clear object or a clear trip, such as a gift, a camera or a parcel | Yes, one |
+| Any page where people do a job, such as a shop list, a payment, a form, a dashboard or a help page | Never |
+| A product with nothing to show as an object | No. Use a strong photo or abstract art instead |
+
+1. **Plan 3 to 5 moments.** Each one has a heading, up to 2 short sentences and one thing that happens to the object. Write them in the plan as a table: the words, what the object does, the background colour.
+2. **Give each moment about 1.5 screens of scrolling.** Five moments are about 7.5 screens. Longer than that feels slow.
+3. **Show the main button on the first moment and the last one.** Keep it in the top bar the whole time, so nobody has to finish the story to use the product.
+4. **Never leave the screen without words for long.** As one moment's words go, the next ones come within a quarter of a screen of scrolling. The one exception is the big moment, such as the box opening.
+5. **It works both ways.** Scrolling back up plays the story backwards.
+6. **Change the background with the moment,** using solid colours from the theme. Let the new colour grow as a circle from behind the object. Don't fade one strong colour into another: halfway through, it looks like mud.
+7. **Let the person touch it once.** For example, they type a name and it appears on the object.
+8. **After the story, the page is a normal page.** It scrolls normally, and the top bar gets a solid background.
+
+A canvas shows still pictures. Draw each moment as its own screen, at desktop and phone size. Say in the plan that the movement can only be judged in a small working page, and ask before you build one.
+
+**Right:** a gift shop shows one box. It sits between the two lines of the heading, comes close so you can put a name on its tag, flies over a globe, lands and opens.
+
+**Wrong:** every section slides, spins and fades in, and none of it says anything about the product.
+
+**Check:** look at each moment as a still picture. The words are easy to read, nothing covers them, and the object is doing something the words talk about. Then read only the headings in order: they tell one story.
 
 ## Step 10. 3D and the one loud thing
 
@@ -432,3 +703,22 @@ Also:
 3. The loud thing appears big once, then returns small elsewhere, like Brimble's bee flying into a later card.
 4. Never ship a page of only text, boxes and buttons.
 5. The loud thing doesn't have to be a mascot, and the logo is not it by default. A logo stays a logo: don't blow it up or turn it into a character unless you are asked to. Look for the idea in what the product does: a 3D object, a texture, a gradient, a type choice, a movement or an illustration.
+
+### When the loud thing is a 3D object
+
+1. **Use the thing the product is about,** such as the box, the card or the camera. Never a random floating shape.
+2. **Use one main object.** Small ones may join it once, in one moment, such as the gifts coming out of the box.
+3. **Build it from the theme's colours,** with one soft light from above and a soft shadow under it when it stands on the ground. No shadow when it flies.
+4. **Give it real details people know:** a ribbon, a tag, a fold, a handle. Plain blocks look unfinished.
+5. **Make it big.** In its main moment it fills 40 to 60% of the screen's height.
+6. **Keep it off the words.** On a wide screen it sits beside the words, or between two lines of the heading. On a tall screen it sits above or below them. On a phone turned sideways, words go on the left and the object on the right.
+7. **It is never the only way to learn something.** Whatever it shows is also in the words.
+8. **Always make a still version** for people who turned on reduced motion and for devices that can't show 3D. The object stands still, or is left out, and the moments become normal sections one under another.
+9. **Real things for sale stay real photos.** The 3D object tells the story. It doesn't replace the product's photo in the shop.
+10. **Don't let the rest of the page go flat.** Below the story, use large photos, the theme's strong colours and different section shapes. See "Balance the layout".
+
+**Right:** the gift box in the logo's blue, with a cream ribbon and a yellow tag. The shop below it shows photos of real gifts.
+
+**Wrong:** a shiny purple ball turning behind the headline of a school fees app.
+
+**Check:** once it is built, look at it at 390 by 844, 820 by 1180, 844 by 390 and 1440 by 900, with movement on and with reduced motion on. No words are covered, nothing goes off the side by accident, and it scrolls without stutter.
