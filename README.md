@@ -1,28 +1,26 @@
 # Taste
 
-Ask an AI to design you a "clean, modern" website and you know what you'll get. The same page everyone else got.
+Taste is a design guide for your AI. It helps Claude, Codex, Cursor and others design websites and apps that fit your product, and don't look like everyone else's.
 
-It isn't really the AI's fault. "Clean" and "modern" can mean anything, so it guesses.
-
-Taste is a guide that takes the guessing out. It tells your AI how big a headline should be, how wide text should run and when to open a modal. And it makes your AI learn about your product before it draws anything.
-
-I started it because I was tired of designing every new project from scratch.
+- It asks about your product before it draws anything.
+- It gives your AI real numbers for spacing, text, colour and buttons.
+- It keeps the page calm, with one thing people remember.
 
 > [!NOTE]
 > This is an early draft. I'm testing the rules one by one, so some of them will change.
 
 ## Set it up once
 
-This way, every AI tool you use knows about Taste, in every project. It works through [Samebook](https://github.com/grtsnx/samebook), a small free tool I made that shares your rules between AI tools.
+You'll type these in your Terminal, the app where you run commands. Taste comes through [Samebook](https://github.com/grtsnx/samebook), a small free tool I made that shares your rules with all your AI tools.
 
 1. Install [Bun](https://bun.sh), the free tool that runs Samebook. Skip this if you have it.
-2. Open your Terminal, the app where you type commands, and install Samebook:
+2. Install Samebook:
 
    ```bash
    bun install -g github:grtsnx/samebook
    ```
 
-3. Connect it to the AI tools on your computer:
+3. Connect it to your AI tools:
 
    ```bash
    samebook connect all
@@ -34,59 +32,68 @@ This way, every AI tool you use knows about Taste, in every project. It works th
    samebook connect taste
    ```
 
-   You'll see `Connected Taste` and its version number.
-5. Start a new chat in Claude Code, Codex, Cursor or Gemini, and say what you want to design:
+5. Restart any AI tool you had open.
 
-   ```text
-   I want to design a website for my product. Here's what it does: ...
-   ```
+## Check that your AI has it
 
-Your AI should talk to you first. It'll ask about your product, then suggest a direction and the actual words for your pages. It only starts designing once you say yes.
-
-If it can draw in a design tool like [pen.dev](https://pen.dev) or Figma, you'll see the design before any code gets written.
-
-### Getting new versions
-
-You don't have to do anything. Samebook checks for a new version each time you start a chat. To see which one you have, run `samebook guides`.
-
-Changed your mind? `samebook disconnect taste` removes it.
-
-## Or just use the file
-
-Don't want to install anything? Download [`TASTE.md`](TASTE.md), put it in your project folder and paste this into your AI tool:
+Start a new chat and type:
 
 ```text
-Read TASTE.md and follow it. I want to design a website for my product.
+samebook check
 ```
 
-You'll need to download it again when there's a new version.
+Your AI should say that Samebook is connected and list Taste. If it doesn't, type the same thing in your Terminal to see what's wrong.
 
-## What's in the guide
+## Design something
 
-It starts with your product. Then it works up from small things to big ones: spacing, text, colour and buttons first, then sections, whole pages and app screens. Motion and 3D come last.
+Tell your AI what you're making. A rough idea, a document or a link is fine:
 
-One idea runs through all of it: **keep everything quiet except one thing.**
+```text
+I want to design a website for my product. Here's what it does: ...
+```
 
-Think of a calm page with one element people remember the next day. The guide helps your AI find that one thing in what your product does.
+Here's what should happen:
 
-A lot of the numbers came from measuring sites I love, like Bachs, Calendly and Cencori. The rest are still my best suggestions.
+1. It asks about your product.
+2. It suggests a direction and the actual words for your pages.
+3. You change what you don't like.
+4. It designs once you say yes.
+
+If your AI can draw in a tool like [pen.dev](https://pen.dev) or Figma, you'll see the design before any code gets written.
 
 ## Make it yours
 
-This is my taste, and yours will be different. [Fork this repo](https://github.com/grtsnx/taste/fork), change the numbers in `TASTE.md` and delete what you don't agree with. It's only text, so you can't break anything.
+This is my taste, and yours will be different. Just tell your AI what to change:
 
-Then connect your copy instead of mine:
+- *"Change this in Taste for me: phone headlines should be 34px."*
+- *"I don't like rounded corners. Remember that for Taste."*
+- *"What have I changed in Taste?"*
 
-```bash
-samebook disconnect taste
-samebook connect your-name/taste
-```
+Your changes are saved in your own Samebook. They always win over the guide, and a new version won't wipe them out.
 
-When you change a rule later, raise the `version` in `guide.json` too. That's how Samebook knows there's something new.
+## Get new versions
 
-## Writing docs too?
+- **You don't have to do anything.** Samebook looks for a new version each time you start a chat.
+- **To see your version:** `samebook guides`
+- **To remove Taste:** `samebook disconnect taste`
 
-[`WRITING.md`](WRITING.md) does the same job for words. It helps your AI write docs and READMEs that sound like a person wrote them.
+## Don't want to install anything?
+
+1. Download [`TASTE.md`](TASTE.md) and put it in your project folder.
+2. Paste this into your AI tool:
+
+   ```text
+   Read TASTE.md and follow it. I want to design a website for my product.
+   ```
+
+You'll need to download it again when there's a new version.
+
+## What's in here
+
+- [`TASTE.md`](TASTE.md): the design guide. It goes from small things like spacing up to whole pages, then motion and 3D.
+- [`WRITING.md`](WRITING.md): how to write docs that sound like a person wrote them.
+
+A lot of the numbers came from measuring sites I love, like Bachs, Calendly and Cencori. The rest are my best suggestions so far.
 
 ## Got stuck, or disagree with a rule?
 
