@@ -134,8 +134,10 @@ Always ask this, before you plan the look. Skip a question only if the brief alr
 |---|---|
 | Did I get this right? | Yes: (what you understood) · No, I'll type it in the chat box |
 | Do you have a logo? | Yes, I'll share it · No, make one for me · Other, I'll type it in the chat box |
-| Do you have colours in mind? | No, you pick for me · Yes, I'll type them in the chat box |
+| Do you have colours in mind? | Use my logo's colours · No, you pick for me · Yes, I'll type them in the chat box |
 | Do you have a font in mind? | No, you pick for me · Yes, I'll type its name in the chat box |
+
+If they say they'll share a logo and it isn't there yet, ask for the picture in the chat and wait for it.
 
 After the answers, open a second form. It has "Is there a site you like?" (No, surprise me · Yes, I'll paste the link in the chat box) and anything that is missing or doesn't match in the brief.
 
@@ -197,6 +199,43 @@ The steps below keep the quality the same everywhere: spacing, readable text, co
 | Depth | Borders, shadows or flat colour. Pick one as the main way to separate things |
 
 If the project already has a brand, follow it.
+
+#### Make the theme from the logo
+
+Do this when the person shares a logo. Colours they type themselves come first. If those don't go with the logo, say so.
+
+**Don't ask about colour codes, or which logo colour goes where.** Decide it yourself and show it in the plan. The person can change it there.
+
+1. **Open the logo and look at it.** Take the exact colours from the file, or with a tool that reads colours from a picture. If you can only judge by eye, use the closest colours you can, and say in the plan that they are close, not exact. Ignore the empty background, shadows and blurry edges.
+2. **Pick the main colour:** the strongest colour in the logo, not always the biggest. It is for buttons and links.
+3. **Keep any other logo colours for small touches,** such as a drawing, a chart or a tag. Never use them for a second kind of button.
+4. **Give the greys a tiny bit of the main colour,** so the page, the lines and the text belong together.
+5. **Fill in the whole table.** Every background gets its own text colour.
+
+| Job | Where it comes from | Text on it |
+|---|---|---|
+| Page | White or near white, with a tiny bit of the main colour | Near black, with a tiny bit of the main colour |
+| Card | A little lighter or darker than the page | Same as the page |
+| Main button | The main colour | White or near black, whichever is easier to read |
+| Quiet button | A very pale main colour | A dark main colour |
+| Small, quiet text | A middle grey from the same family | None |
+| Lines and boxes to type in | A light grey from the same family | None |
+| Ring around the selected thing | The main colour | None |
+| Error | Red, always with a word or an icon. If the logo is red, use a clearly different red | White |
+
+6. **Check that the text is easy to read:** at least 4.5:1 for all text, including on buttons. If a button fails, change its text from white to dark. If that fails too, use a darker shade of the main colour. Never change the logo itself.
+7. **Look at the shape too.** A round logo suits soft corners. A sharp one suits sharp corners. Letters in the logo are a clue for the font.
+8. **Show the theme in the plan:** each colour, its code and its job.
+
+**If the logo is only black, white or grey,** say so. Use near black for the main button, or add one colour from the product's world, and say which you chose.
+
+**Right:** a yellow logo gives a yellow button with near-black text, and greys with a hint of yellow.
+
+**Wrong:** white text on a yellow button, a blue button because it's "safe", or every logo colour spread over the page.
+
+**Check:** put the logo next to the main button. They look like they belong to the same company.
+
+#### Don't use the look every AI tool uses
 
 **When you choose the look yourself, don't take the first one you think of.** AI tools give almost every project the same few looks:
 
