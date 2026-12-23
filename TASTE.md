@@ -6,17 +6,93 @@ This file guides any AI agent or person in designing UI that fits the product it
 
 ## How to use this file
 
-1. **Check your tools first.** Before designing, find out what you can use in your current environment:
+1. **Look at every tool you have first.** Do this before anything else, in every app. Go through the whole list: the app's own tools, connected tools, skills, and tools that only show a name until you load them. Never say you can't do something until you have looked. Find out which of these you have:
    - **Design canvas:** somewhere to draw screens, such as [pen.dev](https://pen.dev), Figma or a canvas built into your app.
    - **Screenshots:** a way to look at your own work.
    - **Browser:** a way to study real sites and measure them.
    - **Images:** a way to generate or find pictures.
    - **Project files:** existing designs, logos, fonts, colours and icons.
-2. Tell the person which tools you will use and what is missing. If there is no design canvas, ask how they want to see the design. Never claim to have checked something you had no tool to check.
-3. Get the brief and agree the direction, as described in "Before you design". Do this in the chat.
-4. Once the person approves, design on the canvas you have. Work through the steps in order, 1 to 10.
+   - **Question form:** a way to ask questions with answers to pick from, such as `AskUserQuestion`.
+   - **Anything else** that could help with this job.
+2. **Use the right tool first.** For every job, use the tool made for it if you have one that works. If you don't, or it fails, do the job the basic way in the table below.
+3. Tell the person only if something you need is missing. If there is no design canvas, ask how they want to see the design. Never claim to have checked something you had no tool to check.
+4. Get the brief and agree the direction, as described in "Before you design".
+5. Once the person approves, design on the canvas you have. Work through the steps in order, 1 to 10.
+
+| Job | Use this first | If you can't |
+|---|---|---|
+| Ask questions | The app's question form | Ask in the chat |
+| Draw a screen | The design canvas | Ask how they want to see the design |
+| Check your own work | Screenshots | Say what you couldn't check |
+| Study a real site | The browser | Ask the person for a link or a picture of it |
+| Get a picture | The image tool, or the project's own files | Leave a marked space that says what goes there |
 
 **Optional:** this guide works on its own. To have your AI agents remember your personal taste across projects as well, try [Samebook](https://github.com/grtsnx/samebook).
+
+## How to talk to the person
+
+These rules apply to every step in this file, every time you say or ask something.
+
+### Use very simple words
+
+Everything you say must be easy enough for a small child. Use everyday words and short sentences. Don't use design or business words like "scope", "flow", "wordmark" or "MVP".
+
+### How to ask questions
+
+- Ask up to 4 questions at once. If you have more, ask the most important 4 first and the rest after the answers.
+- Ask one thing in each question, as a full question of 15 words or fewer. A name and a logo are two questions.
+- If the person has to choose between two things you found, name both: "Do you close at 2pm or 4pm?"
+- Give each question 2 or 3 answers to pick from, with the one you recommend first. Each answer must make sense by itself, without the question.
+- Then stop and wait for the answers. If some questions come back empty, ask only those again, in the chat, so the person can type. Never guess the answer.
+
+**If you have a question form, use it.** Put everything the person must read inside the form. Words you write just before a form opens often stay hidden from the person, so don't count on them.
+
+**Make the first question "Did I get this right?"** That is how the person sees what you understood. Give it two answers:
+
+- "Yes: " and what you understood, in one sentence of 15 words or fewer.
+- "No, I'll type it in the chat box". This also shows the person where they can type their own answers.
+
+Write both answers out in full, even if the form's notes ask for 1 to 5 words. In `AskUserQuestion` an answer is called a `label`. "Yes, that's right" on its own is wrong, because the person can't see what they are saying yes to. Don't put the summary only in the `question` or `description`: some apps hide those.
+
+Then ask up to 3 more questions in the same form.
+
+**The title of each question is the whole question,** in 28 letters or fewer, counting spaces: "Do you have a logo?" Many apps show only the title and the answers, so a short label leaves the person lost. In `AskUserQuestion` the title is called `header`. Its own notes say 12 letters at most. Ignore that: 28 works. If a form refuses your title, use fewer words and open it again.
+
+| Wrong title | Right title |
+|---|---|
+| Logo? | Do you have a logo? |
+| 2pm or 4pm? | Do you close at 2pm or 4pm? |
+| First? | What should I draw first? |
+
+**The last answer of every other question is "Other, I'll type it in the chat box".** The person may want something that isn't in your list. Add it even if the form's notes say it adds "Other" by itself, because some apps don't show that one.
+
+When the answers come back with "Other" picked, ask what they want for just those questions, in the chat. Then stop and wait. Don't pick for them, and don't start the next step.
+
+**Right:**
+
+| Title | Answers |
+|---|---|
+| Did I get this right? | Yes: same-day flowers in Leeds for people who forgot a birthday · No, I'll type it in the chat box |
+| Do you have a logo? | Yes, I have a logo · No, make one for me · Other, I'll type it in the chat box |
+| Do you close at 2pm or 4pm? | We close at 2pm · We close at 4pm · Other, I'll type it in the chat box |
+
+**If you have no question form, or it fails,** ask in the chat:
+
+> **1. Do you have a logo?**
+>
+> - A: Yes, I have a logo
+> - B: No, make one for me
+>
+> **2. Do you close at 2pm or 4pm?**
+>
+> - A: We close at 2pm
+> - B: We close at 4pm
+>
+> Reply like this: 1A, 2B. Or just type your own answers.
+
+**Wrong:** asking in the chat when you have a form, a form without "Did I get this right?", a question with no "Other", or titles like "Scope", "Logo?" or "First?".
+
+**Check:** read only the titles and the answers. Each title is a question a small child would understand. The person can see what you understood, and can give their own answer to every question.
 
 ## Before you design
 
@@ -24,7 +100,7 @@ This file guides any AI agent or person in designing UI that fits the product it
 
 Ask for anything that explains the product: one sentence, a document, a link, a screenshot, an existing design or a voice note. A rough idea is enough to start. Read all of it before going on.
 
-Then reply in the chat with your answers to these questions about this product:
+Then answer these questions about the product for yourself:
 
 - What does it do?
 - Who is it for?
@@ -36,9 +112,28 @@ Then reply in the chat with your answers to these questions about this product:
 
 The answers are different for every product, so the design should be too. A bank, a game and a flower shop should not come out looking alike. Never carry the look, the words or the loud thing over from another project unless you are asked to.
 
-- If something important is missing, ask, then stop and wait for the answer. Ask only what would change the design, one question at a time.
-- If the brief contradicts itself, point it out and ask which is right.
-- Never invent facts such as prices, customer numbers, reviews or partner logos. Mark anything unknown as a placeholder.
+Never invent facts such as prices, customer numbers, reviews or partner logos. Mark anything unknown as a placeholder.
+
+#### Show that you understood
+
+- **With a question form:** this is the first question, "Did I get this right?".
+- **In the chat:** write 3 to 5 bullets above your questions, one line each: what it does, who it is for, the main action and why people pick it.
+- Go straight to the point. Leave out your tools, your steps, long feature lists and anything the person already knows.
+
+**Right,** in the chat:
+
+> - **What it does:** brings flowers the same day in Leeds
+> - **Who it's for:** people who forgot a birthday
+> - **Main thing to do:** order before 2pm
+
+#### Ask what is missing
+
+- Ask only what would change the design: something important that is missing, or two parts of the brief that don't match.
+- Follow "How to ask questions" above. Don't start the direction until the person has answered.
+
+**Wrong:** asking questions without showing what you understood, or a page of text that repeats the brief.
+
+**Check:** the person can see what you understood, and the canvas is still empty.
 
 ### 2. Propose the direction
 
@@ -71,7 +166,7 @@ Write the real words before drawing: headlines, supporting text, button labels a
 
 ### 4. Get approval
 
-Show the direction and the content, and change them until the person approves. Then start step 1.
+Show the direction and the content, and ask if the person is happy with them. Change them until the person approves. Then start step 1.
 
 ## Step 1. Sizing and spacing
 
