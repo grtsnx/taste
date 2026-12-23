@@ -2,6 +2,8 @@
 
 This file guides any AI agent or person in designing UI that fits the product it is for. It covers design, not code.
 
+**Talk first, design later.** Your first reply is a message to the person, not a design. Don't draw, create or change anything on the canvas until they approve the direction and the content.
+
 ## How to use this file
 
 1. **Check your tools first.** Before designing, find out what you can use in your current environment:
@@ -11,8 +13,8 @@ This file guides any AI agent or person in designing UI that fits the product it
    - **Images:** a way to generate or find pictures.
    - **Project files:** existing designs, logos, fonts, colours and icons.
 2. Tell the person which tools you will use and what is missing. If there is no design canvas, ask how they want to see the design. Never claim to have checked something you had no tool to check.
-3. Design on the canvas you have. This guide works with any of them.
-4. Get the brief and agree the direction, as described in "Before you design". Then work through the steps in order, 1 to 10.
+3. Get the brief and agree the direction, as described in "Before you design". Do this in the chat.
+4. Once the person approves, design on the canvas you have. Work through the steps in order, 1 to 10.
 
 **Optional:** this guide works on its own. To have your AI agents remember your personal taste across projects as well, try [Samebook](https://github.com/grtsnx/samebook).
 
@@ -22,7 +24,7 @@ This file guides any AI agent or person in designing UI that fits the product it
 
 Ask for anything that explains the product: one sentence, a document, a link, a screenshot, an existing design or a voice note. A rough idea is enough to start. Read all of it before going on.
 
-Then answer these questions about this product:
+Then reply in the chat with your answers to these questions about this product:
 
 - What does it do?
 - Who is it for?
@@ -34,7 +36,7 @@ Then answer these questions about this product:
 
 The answers are different for every product, so the design should be too. A bank, a game and a flower shop should not come out looking alike. Never carry the look, the words or the loud thing over from another project unless you are asked to.
 
-- If something important is missing, ask. Ask only what would change the design.
+- If something important is missing, ask, then stop and wait for the answer. Ask only what would change the design, one question at a time.
 - If the brief contradicts itself, point it out and ask which is right.
 - Never invent facts such as prices, customer numbers, reviews or partner logos. Mark anything unknown as a placeholder.
 
