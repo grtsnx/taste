@@ -258,9 +258,46 @@ Show the direction and the content, and ask if the person is happy with them. Ch
 
 ## Step 1. Sizing and spacing
 
-1. Spacing steps: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128. Nothing in between.
-2. Sections get 96 to 128px above and below on desktop, 56 to 72px on phone.
-3. The gap inside a group is always smaller than the gap between groups.
+Space shows what belongs together. Things that are close look like one group. Things that are far apart look separate.
+
+### The only sizes to use
+
+4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 120. If a gap looks wrong, move one step up or down. Never use a number that isn't in the list.
+
+### How much space goes where
+
+| Space | Desktop | Phone |
+|---|---|---|
+| Icon to its word | 8px | 8px |
+| Card title to the text under it | 8px | 8px |
+| One button to the next | 12px | 12px |
+| Section heading to the text under it | 16px | 12px |
+| Hero heading to the text under it | 20px | 16px |
+| One card to the next | 24px | 16px |
+| Inside a card, all sides | 24px | 20px |
+| One menu word to the next | 32px | none |
+| Text to the button under it | 40px | 24px |
+| Inside a very large card, all sides | 48px | 24px |
+| Section heading and text to the cards or picture under them | 64px | 32px |
+| Hero words to the picture beside or under them | 64px | 40px |
+| Top bar to the hero | 64px | 32px |
+| Above and below every other section | 120px | 64px |
+| Below the hero | 120px | 64px |
+| Edge of the screen to the content | at least 64px | 20px |
+
+App screens that people use all day are tighter: 16px inside cards, 16px between cards, and 32px between groups.
+
+### Three rules
+
+1. **Closer means related.** The gap after a group is at least 1.5 times the biggest gap inside it. A heading always sits closer to its own text than to what comes before it.
+2. **The same job gets the same space.** If one card has 24px inside, every card like it has 24px.
+3. **Everything starts on the same line.** The logo, headings, text and cards of a page share one left edge.
+
+**Right:** hero heading, 20px, text, 40px, button. Then 120px of empty room before the next section.
+
+**Wrong:** 40px between everything. The heading, the text, the button and the next section all look equally related, so nothing is.
+
+**Check:** measure five gaps on the finished screen. Each one is in the list of sizes, and each gap after a group is at least 1.5 times the biggest gap inside it. Then look at the screen with half-closed eyes: you can still count the groups.
 
 ## Step 2. Text
 
