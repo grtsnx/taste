@@ -62,7 +62,7 @@ Then ask up to 3 more questions in the same form.
 |---|---|
 | Logo? | Do you have a logo? |
 | 2pm or 4pm? | Do you close at 2pm or 4pm? |
-| First? | What should I draw first? |
+| Prices? | Do you have your prices? |
 
 **The last answer of every other question is "Other, I'll type it in the chat box".** The person may want something that isn't in your list. Add it even if the form's notes say it adds "Other" by itself, because some apps don't show that one.
 
@@ -90,7 +90,7 @@ When the answers come back with "Other" picked, ask what they want for just thos
 >
 > Reply like this: 1A, 2B. Or just type your own answers.
 
-**Wrong:** asking in the chat when you have a form, a form without "Did I get this right?", a question with no "Other", or titles like "Scope", "Logo?" or "First?".
+**Wrong:** asking in the chat when you have a form, a form without "Did I get this right?", a question with no "Other", or titles like "Scope" or "Logo?".
 
 **Check:** read only the titles and the answers. Each title is a question a small child would understand. The person can see what you understood, and can give their own answer to every question.
 
@@ -129,6 +129,7 @@ Never invent facts such as prices, customer numbers, reviews or partner logos. M
 #### Ask what is missing
 
 - Ask only what would change the design: something important that is missing, or two parts of the brief that don't match.
+- **Never ask what to draw first, or which pages to make.** That is your job. Work it out from the brief and show it in the plan.
 - Follow "How to ask questions" above. Don't start the direction until the person has answered.
 
 **Wrong:** asking questions without showing what you understood, or a page of text that repeats the brief.
@@ -142,7 +143,13 @@ Keep it to one short page:
 1. **The idea in one sentence:** what someone should understand and feel in the first five seconds.
 2. **The look:** the mood, the type and the colours, each with a reason from the brief.
 3. **The one loud thing:** the memorable element, taken from what the product does. See step 10.
-4. **The pages or screens:** what is needed, and the job of each one.
+4. **The pages, in phases:** list every page the brief needs and the job of each one, then put them in order. Phase 1 is the path to the main action, from the first page to "done". Next come the pages people use after that, such as their account. Pages for the team, such as admin, come last.
+
+Draw one phase at a time. When a phase is done, show it and ask if the person is happy with it. Once they are, go straight on to the next phase without asking which one.
+
+**Right:** "Phase 1: home, choose flowers, pay, order placed. Phase 2: my orders. Phase 3: the florist's page."
+
+**Wrong:** "What should I draw first?"
 
 #### Choose the style for this project
 
