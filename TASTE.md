@@ -18,7 +18,7 @@ This file guides any AI agent or person in designing UI that fits the product it
 2. **Use the right tool first.** For every job, use the tool made for it if you have one that works. If you don't, or it fails, do the job the basic way in the table below.
 3. Tell the person only if something you need is missing. If there is no design canvas, ask how they want to see the design. Never claim to have checked something you had no tool to check.
 4. Get the brief, find inspiration and agree the direction, as described in "Before you design".
-5. Once the person approves, design on the canvas you have. Work through the steps in order, 1 to 10.
+5. Once the person approves, choose the big idea and draw the full first page. See "Choose the big idea from the brief". Then work through the steps in order, 1 to 10.
 
 | Job | Use this first | If you can't |
 |---|---|---|
@@ -405,7 +405,30 @@ This covers the hero heading, section headings, card titles and the headings of 
 
 ### 5. Get approval
 
-Show the direction and the content, and ask if the person is happy with them. Change them until the person approves. Then start step 1.
+Show the direction and the content, and ask if the person is happy with them. Change them until the person approves. Then choose the big idea.
+
+### 6. Choose the big idea from the brief
+
+The first idea is usually the one every site has. So think of 3, then choose the one that fits the brief. Never ask "Which one do you like best?" The brief decides, not a vote.
+
+Do this once, for the first page of a new project. Skip it if the person already gave you a design to follow, or only wants a small change.
+
+1. **Think of 3 different ideas for the first screen.** Each uses the one loud thing from step 10, and a different idea from the 4 sites you opened. Change at least two of these every time: where the words sit, what the biggest thing is, and how the picture or object is used.
+2. **Make one of them brave.** It is the one you would normally be too careful to draw. It still follows every step in this guide.
+3. **Choose the one that shows what the product does, before anyone reads a word.** Go back to the brief: what it is about, who it is for and how they should feel. If two ideas are both true to the brief, they can be two moments of the same page.
+4. **This adds to the rest of this guide.** It never replaces the inspiration, the person's own likes or steps 1 to 10.
+5. **Give it real depth.** The loud thing looks like you could pick it up: real material, light from one side and a soft shadow, or a great photo with a clear front and back. Cut-out photos lined up on a flat colour are not enough. If the person likes 3D, use a real 3D object.
+6. **Draw the full page,** from the top bar to the bottom, at 1440px and 390px. A first screen alone is not a design. Every section comes from something in the brief.
+7. **Make people want to keep going.** Give the page one story that each section moves forward, at least 2 things the person can change and see the result at once, and an ending that finishes what the first screen started. Never use fake countdowns, fake numbers or tricks.
+8. **Show the full page and say in one line why the idea fits the brief.** Then ask what to change, not which one they like.
+
+Then draw the rest of phase 1, starting with step 1.
+
+**Right:** for a flower shop that delivers the same day: a closed bud fills the first screen and opens as you scroll. You type a name and it appears on the card. The page ends with the finished bouquet at a front door.
+
+**Wrong:** three first screens and the question "Which one do you like best?" Also wrong: one great first screen, followed by plain rows of cards.
+
+**Check:** name the line in the brief that each section comes from. Then cover the words on the first screen: the picture alone still says what the product does. Last, point to the 2 things a person can change, and look at the whole page at both sizes.
 
 ## Step 1. Sizing and spacing
 
@@ -634,7 +657,7 @@ Also:
 ## Step 8. Phone and other states
 
 1. Draw every page at 390px and 1440px. If something changes shape in between, also show it at 768px. A page isn't done until its phone size is drawn. Once it is built, check it at 375, 768, 1024 and 1440px. Text columns never fall below 200px: stack them instead.
-2. Every screen also needs: empty, loading, error, long-text and no-permission states, designed with the same care as the main one.
+2. Every screen also needs: empty, loading, error and no-permission states, designed with the same care as the main one. Then try it with hard, real things. See below.
 
 ### How a page changes with the screen
 
@@ -652,6 +675,9 @@ Also:
 2. On a phone, the heading and the main button show without scrolling.
 3. Nothing works only when a mouse is over it. Phones have no mouse.
 4. Don't just shrink the desktop page. If a part isn't needed on a phone, take it out.
+5. Give the phone its own pictures, made or cut for a tall screen. Nothing important is cut off at the side.
+6. Show the real thing people came for by the second screen, such as the gifts in a gift shop. Never make them scroll past several full-screen pictures first.
+7. Put the main choice and the main button in the lower half of the first screen, where a thumb reaches. Never show the same button twice on one screen.
 
 **Right:** four cards in a row on desktop, two and two on a tablet, one under another on a phone.
 
@@ -659,14 +685,109 @@ Also:
 
 **Check:** put the sizes side by side. They have the same words in the same order, and the same main thing stands out.
 
+### Try it with hard, real things
+
+Designs look good with "Jane Doe" and 12 members. Real people have long names, no photo and 1,284 members. Find out what breaks before they do.
+
+Do this for every list, card, table and form. Copy the finished screen, and put these in the copy. Mix them, so each row has a different problem.
+
+| Put this in | For example | What should happen |
+|---|---|---|
+| A very long name | Oluwadamilola Adebayo-Richardson | It goes onto a second line. Nothing beside it is pushed away or squashed |
+| A very short name | Bo | The row still looks full and lined up |
+| A long email or link | oluwadamilola.adebayo@northern-lights-trading.example.com | It breaks onto a second line inside its box |
+| No photo | A person who never added one | A circle of the same size with their first letters |
+| Something left empty | No job title | The line is gone. No lonely dash is left behind |
+| Nothing at all | 0 orders | One line that says why it is empty, and a button to start |
+| Just one | 1 order | "1 order", not "1 orders". One card alone doesn't look broken |
+| Far too many | 1,284 orders | A comma in the number, and pages or "See more" |
+| Big money | ₦12,345,678.90 | The whole number fits. It is never cut |
+| Another language | Words about a third longer | Buttons grow with their words |
+
+When words don't fit, choose one of these:
+
+| What it is | What to do |
+|---|---|
+| Names and titles people need | Let them use 2 lines |
+| Descriptions and messages | Cut after 2 lines with "…", and show it all when it is opened |
+| File names | Cut the middle, because the end is what tells them apart |
+| Prices, dates and numbers | Never cut them. Give them more room |
+
+Use only things that could really happen. A name of 5,000 letters proves nothing.
+
+**Right:** a long name takes two lines, and the photo beside it stays a perfect circle.
+
+**Wrong:** the menu button is pushed off the screen by a long email.
+
+**Check:** put the normal screen beside the hard one, at 1440px and 390px. Everything can still be read and pressed, and nothing goes outside its box.
+
+### Keep the page still while it loads
+
+When a page jumps, people lose their place or press the wrong button. Decide the size of everything before it arrives.
+
+1. **Every picture and video has its space ready,** in its final size, before it loads.
+2. **Loading shapes are the same size as the real thing.** If the card is 320px tall, its grey shape is 320px tall.
+3. **A message never pushes a button.** Leave room for the error under each box people type in, 20px for one line.
+4. **A button keeps its size when its words change,** such as "Save" to "Saving". Make it wide enough for the longest one.
+5. **Numbers that change use figures of the same width,** so 9 to 10 doesn't shake the words around it.
+6. **Nothing new pushes in at the top.** Notices and cookie messages sit over the page, or have a space kept for them.
+7. **Selected things don't get bigger or bolder.** Change their colour or background, not their size.
+
+Things may move when the person asks for it, such as opening a question to read its answer.
+
+**Right:** a grey box the size of the photo, then the photo appears inside it.
+
+**Wrong:** the photo loads, and the "Pay" button drops down just as someone presses it.
+
+**Check:** put the loading, finished and error screens on top of each other. Everything they share is in the same place.
+
 ## Step 9. Motion
 
 1. The headline and main button are visible straight away. Animate around them.
 2. Hover and press: 150ms. Menus: 200ms. Modals, sheets and drawers: 250 to 350ms.
 3. Ease out on entry, for example `cubic-bezier(0.2, 0.8, 0.2, 1)`. Exits are faster than entries.
-4. Actions repeated all day get little or no animation.
+4. Actions repeated all day get little or no animation. See "Small movements".
 5. Smooth scroll and 3D are for marketing pages only. Never take over the scroll: the page always moves at the speed of the person's hand.
-6. Respect reduced-motion settings.
+6. For people who turned on reduced motion, nothing slides, grows or bounces. Soft fades can stay.
+
+### Small movements
+
+A small movement should tell people something: "I heard you", or "this came from here". If you can't say what it tells them, leave it out.
+
+**First, ask how often people will see it:**
+
+| How often | What to do |
+|---|---|
+| All day long, or with a keyboard, such as a shortcut or changing tabs | No movement. It would only make people wait |
+| Many times a day, such as pointing at a row in a list | Only a colour change, 150ms or less |
+| Sometimes, such as a pop-up or a message | The normal movements below |
+| Once or rarely, such as a first visit or a finished order | Something special is welcome here |
+
+**Then use these:**
+
+| What | How it moves |
+|---|---|
+| Button | Shrinks to 97% the moment it is pressed, and comes back when let go |
+| Menu | Grows out of the button that opened it, from 95% to full size |
+| Pop-up in the middle | Grows from its own centre, from 95% to full size |
+| Side sheet or drawer | Slides in from its own edge |
+| Many things arriving | One after another, 30 to 80ms apart, all done in 300ms |
+
+1. **Never start from nothing.** Things start at 90% size or more and fade in. Things that grow from a dot feel fake.
+2. **Leave the way you came.** What slides in from the right goes out to the right.
+3. **People can change their mind halfway.** A menu that is still opening closes at once when they press again.
+4. **Never make people wait.** Everything can be pressed as soon as it can be seen.
+5. **Move the box or the things inside it, not both.**
+6. **Only things people threw can bounce,** such as a card they swiped.
+7. **Don't fade in every section as people scroll.** One entrance at the top is enough.
+
+A canvas shows still pictures. Draw how the button looks when pressed, and write each movement beside the screen: what moves, from where, and how long it takes.
+
+**Right:** "The menu grows out of the profile photo, from 95% to 100%, in 200ms."
+
+**Wrong:** "Add smooth, modern animations."
+
+**Check:** point at each movement and say what it tells the person. If you can't, take it out.
 
 ### A story that moves as you scroll
 

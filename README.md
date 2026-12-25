@@ -57,7 +57,8 @@ Here's what should happen:
 1. It asks about your product.
 2. It suggests a direction and the actual words for your pages.
 3. You change what you don't like.
-4. It designs once you say yes.
+4. Once you say yes, it chooses the idea that fits your product best and draws the full page.
+5. It designs the rest to match.
 
 If your AI can draw in a tool like [pen.dev](https://pen.dev) or Figma, you'll see the design before any code gets written.
 
