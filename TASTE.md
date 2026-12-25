@@ -18,7 +18,7 @@ This file guides any AI agent or person in designing UI that fits the product it
 2. **Use the right tool first.** For every job, use the tool made for it if you have one that works. If you don't, or it fails, do the job the basic way in the table below.
 3. Tell the person only if something you need is missing. If there is no design canvas, ask how they want to see the design. Never claim to have checked something you had no tool to check.
 4. Get the brief, find inspiration and agree the direction, as described in "Before you design".
-5. Once the person approves, choose the big idea and draw the full first page. See "Choose the big idea from the brief". Then work through the steps in order, 1 to 10.
+5. Once the person approves, choose the big idea and draw the full first page. See "Choose the big idea from the brief". Then work through the steps in order, 1 to 10. Last, do "Before you show it" at the end of this file.
 
 | Job | Use this first | If you can't |
 |---|---|---|
@@ -87,19 +87,19 @@ On a new project, ask the 3 questions about the look in the same form. See "Ask 
 
 When the answers come back with "Other" picked, ask what they want for just those questions, in the chat. Then stop and wait. Don't pick for them, and don't start the next step.
 
-**Right:**
+**Right.** These come from both forms. The last one waits for the second form:
 
 | Title | Answers |
 |---|---|
 | Did I get this right? | Yes: same-day flowers in Leeds for people who forgot a birthday · No, I'll type it in the chat box |
-| Do you have a logo? | Yes, I have a logo · No, make one for me · Other, I'll type it in the chat box |
+| Do you have a logo? | Yes, I'll share it · No, make one for me · Other, I'll type it in the chat box |
 | Do you close at 2pm or 4pm? | We close at 2pm · We close at 4pm · Other, I'll type it in the chat box |
 
 **If you have no question form, or it fails,** ask in the chat:
 
 > **1. Do you have a logo?**
 >
-> - A: Yes, I have a logo
+> - A: Yes, I'll share it
 > - B: No, make one for me
 >
 > **2. Do you close at 2pm or 4pm?**
@@ -112,6 +112,34 @@ When the answers come back with "Other" picked, ask what they want for just thos
 **Wrong:** asking in the chat when you have a form, a form without "Did I get this right?", a question with no "Other", or titles like "Scope" or "Logo?".
 
 **Check:** read only the titles and the answers. Each title is a question a small child would understand. The person can see what you understood, and can give their own answer to every question.
+
+### When the person tells you something is wrong
+
+People often say how it feels, not what to change. Find the real cause before you change anything:
+
+| They say | Look at this first |
+|---|---|
+| "It feels slow" | Movements that are too long, or that start slowly. See step 9 |
+| "It jumps" | Space that wasn't kept, or a movement that starts again from the beginning |
+| "The numbers shake" | Figures of different widths |
+| "It looks squashed" or "It's too busy" | Gaps, and things that can be taken out |
+| "It looks like a template" | The loud thing, and sections with the same shape |
+| "It feels dead" | Buttons that don't react when pressed |
+| "The corners look off" | The inner corner, which should be smaller than the outer one |
+| "I can't press it" | A touch area under 44px, or something lying on top |
+
+Then make sure you don't need to be told twice:
+
+1. **Fix it everywhere, not only where they pointed.** If one card's shadow is wrong, look at every card.
+2. **Turn it into a rule with a reason.** "Cards use a soft shadow and no line, because a line makes them look flat." If they didn't say why, ask. Never make up the reason.
+3. **Not too small, not too big.** "This card has a shadow" helps once. "Never use lines" breaks tables and boxes people type in. "Cards and menus use a shadow" is right.
+4. **Save it** where the next agent will read it: in Samebook if it is connected, or in the project's notes.
+
+**Right:** "You said the menu feels slow. It took 400ms, so I made every menu 200ms."
+
+**Wrong:** "I made it smoother."
+
+**Check:** read only the rule you saved. An agent who wasn't here could get it right the first time.
 
 ## Before you design
 
@@ -226,6 +254,35 @@ If you only saw one size, or only the first screen, that site doesn't count yet.
 **Wrong:** "Inspired by Apple: clean, modern and premium." It names no real thing, so nobody can draw it.
 
 **Check:** the plan has 4 links you opened, and one exact idea from each. You can say which gallery or search each one came from. Someone who reads an idea could draw it without seeing the site.
+
+#### Study the hard part
+
+Most products have one part that is hard to get right, such as search, booking a time or paying. Before you draw that part, open 4 products that do it well. One of them comes from a different kind of business. These can be the same sites as above.
+
+Look for the same things in each one, so you can compare them:
+
+- what shows before the person does anything
+- what shows while it loads, when nothing is found and when it goes wrong
+- what the keyboard does, and what a finger does
+- what moves, and what stays still
+- the exact words on the buttons
+- what they left out
+
+| What you find | What to do |
+|---|---|
+| All of them do it | Do it too. People already know it |
+| Half of them do it | Find out why they differ, and follow the ones whose customers are most like yours |
+| Only one does it | It is either their best idea or a mistake. Work out which before you use it |
+
+For each fact, write where you got it: you used it yourself, its help page says so, or you only heard about it. Never build on the last kind. End with one clear choice, not a list for the person to pick from.
+
+If something is behind a sign-in, don't make an account. Say you couldn't look.
+
+**Right:** "All 4 show recent searches before you type, so ours does too."
+
+**Wrong:** "Popular apps have fast search", without opening one.
+
+**Check:** for each choice in the hard part, you can name the product you saw it in.
 
 ### 3. Propose the direction
 
@@ -424,7 +481,7 @@ Do this once, for the first page of a new project. Skip it if the person already
 
 Then draw the rest of phase 1, starting with step 1.
 
-**Right:** for a flower shop that delivers the same day: a closed bud fills the first screen and opens as you scroll. You type a name and it appears on the card. The page ends with the finished bouquet at a front door.
+**Right:** for a flower shop that delivers the same day: a closed bud fills the first screen and opens as you scroll. You type a name and pick a ribbon, and both show on the bouquet at once. The page ends with the finished bouquet at a front door.
 
 **Wrong:** three first screens and the question "Which one do you like best?" Also wrong: one great first screen, followed by plain rows of cards.
 
@@ -459,6 +516,8 @@ Space shows what belongs together. Things that are close look like one group. Th
 | Below the hero | 120px | 64px |
 | Edge of the screen to the content | at least 64px | 20px |
 
+On a tablet, use a size from the list between the two numbers. The same goes for the hero heading.
+
 App screens that people use all day are tighter: 16px inside cards, 16px between cards, and 32px between groups.
 
 ### Three rules
@@ -480,7 +539,7 @@ App screens that people use all day are tighter: 16px inside cards, 16px between
 | Use | Size | Weight | Letter spacing | Line height |
 |---|---|---|---|---|
 | Hero | 54 to 90px desktop, 38 to 44px phone | project choice | -0.03 to -0.05em | 1.0 to 1.1 |
-| Section heading | 36 to 48px | project choice | -0.03em | 1.08 to 1.15 |
+| Section heading | 36 to 48px desktop, 28 to 32px phone | project choice | -0.03em | 1.08 to 1.15 |
 | Card title | 18 to 24px | project choice | -0.02em | 1.25 |
 | Body | 16 to 18px | 400 | 0 | 1.5 |
 | App text | 13 to 14px | 400 or 500 | 0 | 1.45 |
@@ -507,6 +566,21 @@ App screens that people use all day are tighter: 16px inside cards, 16px between
 1. Balance headline lines and never leave one word alone on the last line.
 2. Centre text only when it is 3 lines or fewer. Anything longer is left-aligned.
 
+### Small things that make text look right
+
+1. **Words in ALL CAPITALS get more room between the letters:** 0.04 to 0.08em. Use them only for labels of 1 to 3 words.
+2. **In an app, make a word stand out with weight, not italics.** Same size, weight 500 or 600.
+3. **Underline links inside a paragraph, and nothing else.** An underline means "press me".
+4. **On a phone, the text in a box people type in is at least 16px.** With smaller text, an iPhone zooms in and the page slides about.
+5. **Leave room for marks above and below letters,** as in Ọláṣubọ̀mí or Đặng Thị Ngọc Hân. Never cut off the top or the bottom of a line.
+6. **Let boxes grow with their words.** Some people make all their text twice as big. A box with a fixed height cuts it off.
+
+**Right:** a small label that says NEW ARRIVALS at 12px, with 0.06em between the letters.
+
+**Wrong:** a blue underlined heading that does nothing when you press it.
+
+**Check:** make the text twice as big. Nothing is cut off and nothing overlaps.
+
 ## Step 3. Colour
 
 1. Give every colour one job: background, text, lines, action. One colour is for action, and nothing else uses it.
@@ -516,6 +590,7 @@ App screens that people use all day are tighter: 16px inside cards, 16px between
 5. If coloured cards suit the project, use at most 4 colours, taken from its own palette.
 6. Status colours always come with a word or icon.
 7. Body text contrast is at least 4.5:1.
+8. Icons that mean something are at least 3:1. If a box people type in only has a light line around it, give it a label above and its own pale background, so it can still be seen.
 
 ### Blends
 
@@ -528,19 +603,61 @@ Only if a blend suits the project.
 5. Text sits on the calm part of the blend.
 6. No gradient text.
 
+### See-through surfaces
+
+Only if frosted glass suits the project.
+
+1. Use it only for things that float over the page, such as the top bar, a menu or a drawer. Normal cards stay solid.
+2. Make it 60 to 80% solid, with a blur of about 20px behind it.
+3. Never put one see-through surface on top of another.
+4. Text on it is one weight heavier than normal, and never pale grey.
+5. A big surface has a deeper shadow than a small one.
+6. Where the page slides under the top bar, use a short soft fade instead of a hard line.
+7. Make a solid version for people who turned off see-through effects.
+
+**Right:** a top bar that shows a soft blur of the photo sliding under it, with dark, medium-weight words.
+
+**Wrong:** a glass card on a glass panel over a busy photo.
+
+**Check:** put the brightest and the darkest part of the page behind it. The words are easy to read both times.
+
 ## Step 4. Small parts
 
 Buttons, inputs, cards and icons.
 
-1. Use the corner family chosen for the project: sharp (4 to 6px), soft (10 to 18px) or round (pill buttons).
-2. Inner corner = outer corner minus the padding between them.
+1. Use the corner family chosen for the project: sharp (4 to 6px), soft (10 to 18px) or round (pill buttons, with 20 to 28px on cards and pop-ups).
+2. Inner corner = outer corner minus the padding between them. If that gives less than 4px, use 4px.
 3. Use the depth chosen for the project. Whatever it is, things that float, such as menus and modals, must stand out clearly.
 4. Buttons are 40 to 48px tall on marketing pages and 32 to 36px in apps. Touch targets are at least 44px on phones.
 5. No card inside a card inside a card.
 
+### Every way a button can look
+
+Draw all six. People notice when a button doesn't answer them.
+
+| When | How it looks |
+|---|---|
+| Waiting | The normal button |
+| A mouse is over it | A slightly darker or lighter colour. Only for a mouse, never on touch |
+| Pressed | 97% of its size and a little darker, the moment the finger lands |
+| Reached with the keyboard | A 2px ring in the main colour, with a 2px gap around the button |
+| Busy | The same size, with words that say what is happening: "Sending" |
+| Can't be used yet | Paler, with a few words beside it that say why |
+
+1. **It looks like you can press it.** Buttons look like buttons. Things you can't press never look like buttons.
+2. **A small icon can have a big touch area.** A 20px icon still gets 44px to press, and two touch areas never overlap.
+3. **Never take away the keyboard ring.** Some people can't use a mouse, and it shows them where they are.
+
+**Right:** "Pay ₦12,500" turns into "Paying" and stays the same width.
+
+**Wrong:** the button goes grey, nothing says why, and people press it again and again.
+
+**Check:** put the six side by side. You can tell them apart, and none of them changes size except the pressed one.
+
 ### Icons
 
 1. Use one icon set per project, with one line thickness. Never mix sets.
+2. Centre an icon by eye, not only by numbers. A play triangle in a circle needs to move a little to the right to look centred.
 
 ## Step 5. Sections
 
@@ -553,7 +670,7 @@ Header, hero, features, pricing, questions and footer.
 
 ### Balance the layout
 
-1. **Each section has one main thing.** It takes up more room than anything else there, about 60% of the width next to 40%.
+1. **Each section has one main thing.** A row of equal cards counts as one thing. It takes up more room than anything else there, about 60% of the width next to 40%.
 2. **Balance big with empty.** Put a large picture on one side, and a few words with room around them on the other. Don't fill the empty side.
 3. **Change the shape as the page goes down.** For example: words beside a picture, then a row of cards, then one wide picture. Swap sides the next time words sit beside a picture.
 4. **Things in one row line up.** Cards in a row have the same height, and their titles start on the same line.
@@ -654,9 +771,53 @@ Also:
 4. Toasts only confirm things that already happened, with Undo where possible. Errors the person must fix appear next to the field, never only in a toast.
 5. A tooltip never holds anything essential, because phones have no hover.
 
+### People always know where they are
+
+1. **Every screen answers three questions:** where am I, where can I go, and how do I get out.
+2. **Name things after what is inside.** "Orders" and "Customers", not "Manage" or "Hub".
+3. **Show the common choices first.** Put the rest one press away, behind words that say what is there, such as "Delivery notes".
+4. **Put a control next to the thing it changes.** If it needs a sentence to explain it, move it closer first.
+5. **The same thing looks the same and sits in the same place on every screen.**
+
+**Right:** a new order asks for a name and an address. "Add a gift note" opens the rest.
+
+**Wrong:** one screen with 22 boxes, and a menu word that says "Tools".
+
+**Check:** open any screen on its own, without coming from another one. A new person can say where they are and how to go back.
+
+### Waiting and messages
+
+1. **Answer at once.** When someone presses a heart, it fills straight away. If saving fails, put it back and say so. Never do this with money: wait until the payment is really done.
+2. **Very short waits show nothing.** Under 300ms, a loading sign only flashes. After that, show loading shapes.
+3. **Keep the old list on the screen** while a new one loads, a little paler. Don't clear the page each time someone changes a filter.
+4. **One job, one message.** "Sending" turns into "Sent" in the same place. It doesn't become a second message.
+5. **A small message stays for about 4 seconds.** The clock stops while someone is pointing at it, touching it, or looking at another tab. Show 3 at most. The ones behind sit 14px further back and 5% smaller each, and spread out when someone points at them.
+6. **Dates are easy to read.** "Just now", "2 hours ago", "3 days ago". After 7 days, show the real date.
+
+**Right:** "Uploading 3 photos" turns into "3 photos added", with Undo beside it.
+
+**Wrong:** a full-screen spinner after every press.
+
+**Check:** go through one job with a slow connection. At every moment, the screen says what is happening.
+
+### When people make a mistake
+
+1. **Let them undo.** It is kinder than asking "Are you sure?" every time. People stop reading that question.
+2. **Ask first only when it can't be undone.** That is what "destructive" means in "Which container to use". The button says what will happen: "Delete 12 photos", not "OK".
+3. **To delete something with everything inside it,** such as an account or a whole project, make the button in the alert dialog a hold to delete button. A colour fills the button over 2 seconds. Letting go early empties it at once. Give keyboard users a normal question instead.
+4. **Show a mistake when they leave the box,** not while they are still typing and not only at the end.
+5. **Say how to fix it.** "Add the part after @", not "Invalid email".
+6. **Never throw away what they typed.**
+
+**Right:** a message says "Order removed", with Undo. The order comes back exactly as it was.
+
+**Wrong:** a form that empties itself because one box was wrong.
+
+**Check:** make 3 mistakes on purpose. You can get back from each one without typing anything twice.
+
 ## Step 8. Phone and other states
 
-1. Draw every page at 390px and 1440px. If something changes shape in between, also show it at 768px. A page isn't done until its phone size is drawn. Once it is built, check it at 375, 768, 1024 and 1440px. Text columns never fall below 200px: stack them instead.
+1. Draw every page at 390px and 1440px. If something changes shape in between, also show it at 768px. A page isn't done until its phone size is drawn. Once it is built, check it at 375, 768, 1024 and 1440px. Text columns never fall below 200px, or 300px beside a picture: stack them instead.
 2. Every screen also needs: empty, loading, error and no-permission states, designed with the same care as the main one. Then try it with hard, real things. See below.
 
 ### How a page changes with the screen
@@ -671,7 +832,7 @@ Also:
 | Table | Full table | Full table, or fewer columns | One card for each row |
 | Main button | As wide as its words | As wide as its words | Full width |
 
-1. Nothing goes off the side of the screen, except the next card of a carousel.
+1. Nothing goes off the side of the screen, except the next card of a carousel or a picture you cut on purpose.
 2. On a phone, the heading and the main button show without scrolling.
 3. Nothing works only when a mouse is over it. Phones have no mouse.
 4. Don't just shrink the desktop page. If a part isn't needed on a phone, take it out.
@@ -683,7 +844,7 @@ Also:
 
 **Wrong:** the desktop page made smaller, with 9px text and four thin cards.
 
-**Check:** put the sizes side by side. They have the same words in the same order, and the same main thing stands out.
+**Check:** put the sizes side by side. Apart from the parts you took out for the phone, they have the same words in the same order, and the same main thing stands out.
 
 ### Try it with hard, real things
 
@@ -729,7 +890,7 @@ When a page jumps, people lose their place or press the wrong button. Decide the
 2. **Loading shapes are the same size as the real thing.** If the card is 320px tall, its grey shape is 320px tall.
 3. **A message never pushes a button.** Leave room for the error under each box people type in, 20px for one line.
 4. **A button keeps its size when its words change,** such as "Save" to "Saving". Make it wide enough for the longest one.
-5. **Numbers that change use figures of the same width,** so 9 to 10 doesn't shake the words around it.
+5. **Numbers that change use figures of the same width,** and have room for the longest one. Going from "1 to 20" to "981 to 1,000" must not move the "Next" arrow away from the finger pressing it. A count that loads late, such as "Open 12", has its space kept too.
 6. **Nothing new pushes in at the top.** Notices and cookie messages sit over the page, or have a space kept for them.
 7. **Selected things don't get bigger or bolder.** Change their colour or background, not their size.
 
@@ -740,6 +901,24 @@ Things may move when the person asks for it, such as opening a question to read 
 **Wrong:** the photo loads, and the "Pay" button drops down just as someone presses it.
 
 **Check:** put the loading, finished and error screens on top of each other. Everything they share is in the same place.
+
+### Make it feel right in the hand
+
+A phone page can look right and still feel wrong. These are the things people feel:
+
+1. **Nothing important sits under the camera cut-out at the top or the bar at the bottom.** Colours go all the way to the edge. Words and buttons stay clear of both.
+2. **The first screen fits with the browser's own bars showing.** They take up room, so a button at the very bottom can be hidden.
+3. **The right keyboard opens.** Numbers for a code, an @ key for an email. The big key says what it does, such as "Search" or "Send".
+4. **The keyboard covers about half the screen.** The box they are typing in and its button stay in view above it.
+5. **What follows a finger can be swiped.** Say it with a shape, such as a small bar at the top of a drawer. There is always a button that does the same thing.
+6. **Swiping sideways never fights with scrolling down.**
+7. **A tiny buzz only for big moments,** such as an order going through. It comes together with something they can see, because many phones have it turned off.
+
+**Right:** the "Send" button sits just above the keyboard while someone writes the gift note.
+
+**Wrong:** a menu at the bottom with its words behind the phone's own bar.
+
+**Check:** draw one screen with the keyboard open. Then, once it is built, use it on a real phone with one hand. A small window on a computer can't show you these problems.
 
 ## Step 9. Motion
 
@@ -758,7 +937,7 @@ A small movement should tell people something: "I heard you", or "this came from
 
 | How often | What to do |
 |---|---|
-| All day long, or with a keyboard, such as a shortcut or changing tabs | No movement. It would only make people wait |
+| All day long, or with a keyboard, such as a shortcut, or running down a menu | No movement, and colours change at once. Anything slower trails behind the hand |
 | Many times a day, such as pointing at a row in a list | Only a colour change, 150ms or less |
 | Sometimes, such as a pop-up or a message | The normal movements below |
 | Once or rarely, such as a first visit or a finished order | Something special is welcome here |
@@ -773,7 +952,7 @@ A small movement should tell people something: "I heard you", or "this came from
 | Side sheet or drawer | Slides in from its own edge |
 | Many things arriving | One after another, 30 to 80ms apart, all done in 300ms |
 
-1. **Never start from nothing.** Things start at 90% size or more and fade in. Things that grow from a dot feel fake.
+1. **Never start from nothing.** Things start at 90% size or more and fade in. Things that grow from a dot feel fake. A background colour that spreads is fine.
 2. **Leave the way you came.** What slides in from the right goes out to the right.
 3. **People can change their mind halfway.** A menu that is still opening closes at once when they press again.
 4. **Never make people wait.** Everything can be pressed as soon as it can be seen.
@@ -789,6 +968,120 @@ A canvas shows still pictures. Draw how the button looks when pressed, and write
 
 **Check:** point at each movement and say what it tells the person. If you can't, take it out.
 
+### How long and how it slows down
+
+| What moves | How it speeds up and slows down | How long |
+|---|---|---|
+| Something arriving or leaving | Starts fast, ends slowly | The times at the top of this step |
+| Something already on the screen going to a new place | Starts slowly, speeds up, ends slowly: `cubic-bezier(0.77, 0, 0.175, 1)` | 200 to 300ms |
+| A colour change | Soft and even | 150ms |
+| Something that shows time, such as a progress bar | The same speed all the way | As long as the job takes |
+
+1. **Never start slowly when someone is waiting for an answer.** It feels late, even at the same length.
+2. **Leaving takes about 20% less time than arriving.** 250ms in, 200ms out.
+3. **Big things and long trips take a little longer.** A menu that fills the whole screen takes 350ms. The same 200ms that suits a small menu makes it look thrown at you.
+4. **The small help words next to an icon wait half a second before they show,** so they don't pop up when a mouse only passes by. Once one is open, the next ones open at once with no movement.
+5. **All the parts of one thing use the same timing.** If a drawer and the words inside it move at different speeds, it looks like two things.
+6. **Calm products move calmly.** A bank is quick and still. A children's game can be livelier. Bouncing is still only for things people threw.
+
+**Check:** slow the movement down to a tenth of its speed and watch it. Nothing jumps, stops hard or passes through something else.
+
+### When many things move together
+
+Moving more things doesn't make it better. Give each part a job first:
+
+| Job | What it does |
+|---|---|
+| The main thing, only one | Moves first, and moves the furthest: about 12px |
+| Its helpers, such as the text and the button | Follow with a smaller move: about 6 to 8px |
+| Decoration | Only fades in |
+| Everything else | Stays still |
+
+1. **If two things both want to be the main thing, fix the layout.** Movement can't solve that.
+2. **Make the gaps a little shorter each time,** such as 60, 50, then 40ms. The same gap every time looks like a machine.
+3. **When one item goes, the others close the gap at the same time.** They don't wait for it to finish.
+4. **When one view replaces another, never show both at once.** The old words are gone in about 90ms. The new ones start just before that ends, while the box is still changing size. Two sets of words on top of each other can't be read.
+5. **Going forward and going back move in opposite directions.** Next comes in from the right, back comes in from the left.
+6. **Everything leaves at once.** Never make people watch things go one by one.
+7. **Charts, prices and tables don't dance when they load.** A number may roll only when it really changed.
+8. **Something that repeats to get attention waits about 2.5 seconds, then moves only every 6 seconds or so.** It stops as soon as the person starts using the page.
+
+The first screen of a marketing page may take its time: 100 to 150ms apart. The headline and the main button are still there from the start.
+
+**Right:** the photo rises 12px, the caption follows with 6px, and the background stays still.
+
+**Wrong:** a drawer slides in, then its eight menu words slide in one after another.
+
+**Check:** count the things that move at once. You can say which one is the main thing. Then imagine seeing it 50 times in one day. If you'd want to skip it, make it smaller or take it out.
+
+### Learn to see the difference
+
+Bad movement still looks smooth. That is why it gets through. Know these pairs, and the reason for each one, so you can judge something that isn't in this guide.
+
+| What | Looks fine, but wrong | Right | Why |
+|---|---|---|---|
+| A button being pressed | Shrinks to 90% | Shrinks to 97% | You should feel it, not watch it. If you can clearly see it shrink, it is too much |
+| A pop-up opening | Grows from a dot | Grows from 95% | Nothing real comes out of nowhere. Even an empty balloon has a shape |
+| A menu opening | Grows from its own middle | Grows out of the button that was pressed | It says "you pressed this, and this came from it" |
+| A message arriving | Starts slowly, then speeds up | Starts fast, then settles | Both take the same time. The first one feels late |
+| A menu that fills the screen | 200ms | 350ms | It is big and travels far. A truck doesn't stop like a bicycle |
+| Running down a menu with a mouse | The highlight glides from row to row | The highlight is just there | The glide is always one step behind the hand |
+| Taking one item out of a row | It fades out, then the others move | The others move while it fades | Waiting in the middle makes one action feel like two |
+| A side drawer with a list in it | The drawer arrives, then the rows arrive one by one | The drawer arrives with everything in it | People came to read the list, not to watch it |
+| The first screen of a website | Every part rises the same way, with the same gap | The headline leads, its helpers follow with less movement, and the small label only fades | Equal movement says everything is equally important |
+| A question opening to show its answer | A bounce in a bank app | No bounce | A bounce says "play". People want their money to feel safe |
+| Pressing twice, fast | It jumps to the start and plays again | It turns round from where it is | The screen follows the person, not its own plan |
+| A price that changes | Every figure rolls, and the words beside it jump | Only the figures that changed roll, up for more and down for less | Moving only what changed shows what changed |
+
+**Right:** "The answer opens in 200ms with no bounce, because this is a bank app."
+
+**Wrong:** "I added a bounce to make it feel alive."
+
+**Check:** hide the "Why" column and say the reason yourself for each movement you used. If you can't, you are copying, not choosing.
+
+### Small touches people remember
+
+Use one or two in a project, where they help. Never all of them.
+
+1. **The chosen tab.** The coloured pill slides behind the words, and each letter changes colour exactly where the pill touches it. Fading the letters by themselves never matches the pill.
+2. **One word turning into another in a button,** such as "Copy" into "Copied". A very light blur, about 2px, in the middle of the change makes the eye see one thing changing, not two things swapping.
+3. **A photo that uncovers itself.** It opens from top to bottom, once, when about 100px of it is on the screen. Its space is already there, so nothing moves. For marketing pages only, 1 or 2 photos on a page.
+4. **Before and after.** Two photos on top of each other, with a handle to drag. Better than any sentence that says "see the difference".
+5. **The page behind a drawer** gets slightly smaller and rounder on a phone, and comes back as the drawer is pulled down. It says the page is still there.
+6. **Something that follows the mouse** comes along softly, a little late. Only for decoration. On a real chart, the number is there at once.
+7. **A loading circle that turns faster** makes the same wait feel shorter.
+
+**Right:** a home decor shop where you drag a handle to see the room before and after.
+
+**Wrong:** a shop with a page that shrinks, letters that blur, photos that uncover themselves and a dot that chases the mouse.
+
+**Check:** take each one out and look again. If nobody would miss it, leave it out.
+
+### Things you move with a finger
+
+For drawers, cards you swipe away and photos you drag.
+
+1. **While the finger is down, the thing sticks to it.** It moves exactly as far as the finger does, from the spot where it was touched.
+2. **A quick flick is enough.** It closes when it is dragged about 40% of the way, or when it is flicked fast over a short distance.
+3. **It keeps the finger's speed when let go,** and goes on to where it was heading.
+4. **At the end, it pulls back like a rubber band.** The further you pull, the less it moves. It never stops as if it hit a wall.
+5. **What is linked moves with it.** The dark layer behind a drawer gets lighter as the drawer goes down, and darker again if it comes back up.
+6. **It can be caught halfway** and pulled back.
+7. **It leaves the way it came.** A message that came up from the bottom is swiped down.
+8. **It goes where it was thrown,** not to the nearest place. A small video flicked towards the top right lands in the top right corner, even if it was let go near the bottom.
+9. **Reading comes before dragging.** If the drawer has a long list in it, the finger moves the list. The drawer only starts to move when the list is back at its top. Wait a tenth of a second there, so a fast scroll doesn't close it by accident.
+10. **A tall drawer has stops,** such as a peek, half and full. It goes to the nearest one, and a hard flick skips one.
+11. **It doesn't let go by itself.** It keeps following when the finger slides off it, and a second finger changes nothing.
+12. **Pressing again adds to it.** Five fast presses on "Next" travel five photos in one smooth run. They don't stop and start five times.
+
+Draw three moments of it: resting, halfway and gone.
+
+**Right:** you pull the drawer down a little, change your mind, push it back up, and the page behind gets dark again with it.
+
+**Wrong:** nothing moves until you let go, and then the drawer jumps shut.
+
+**Check:** once it is built, try a slow drag, a quick flick, and letting go halfway, on a real phone.
+
 ### A story that moves as you scroll
 
 One object stays on the screen while the person scrolls. Scrolling moves it, turns it or opens it, and the words change with it.
@@ -799,9 +1092,9 @@ One object stays on the screen while the person scrolls. Scrolling moves it, tur
 | Any page where people do a job, such as a shop list, a payment, a form, a dashboard or a help page | Never |
 | A product with nothing to show as an object | No. Use a strong photo or abstract art instead |
 
-1. **Plan 3 to 5 moments.** Each one has a heading, up to 2 short sentences and one thing that happens to the object. Write them in the plan as a table: the words, what the object does, the background colour.
+1. **Plan 3 to 5 moments.** If people come to choose something, such as gifts, the real things show by the second moment. Each one has a heading, up to 2 short sentences and one thing that happens to the object. Write them in the plan as a table: the words, what the object does, the background colour.
 2. **Give each moment about 1.5 screens of scrolling.** Five moments are about 7.5 screens. Longer than that feels slow.
-3. **Show the main button on the first moment and the last one.** Keep it in the top bar the whole time, so nobody has to finish the story to use the product.
+3. **Show the main button on the first moment and the last one.** Keep it in the top bar the rest of the time, so nobody has to finish the story to use the product.
 4. **Never leave the screen without words for long.** As one moment's words go, the next ones come within a quarter of a screen of scrolling. The one exception is the big moment, such as the box opening.
 5. **It works both ways.** Scrolling back up plays the story backwards.
 6. **Change the background with the moment,** using solid colours from the theme. Let the new colour grow as a circle from behind the object. Don't fade one strong colour into another: halfway through, it looks like mud.
@@ -829,7 +1122,7 @@ A canvas shows still pictures. Draw each moment as its own screen, at desktop an
 
 1. **Use the thing the product is about,** such as the box, the card or the camera. Never a random floating shape.
 2. **Use one main object.** Small ones may join it once, in one moment, such as the gifts coming out of the box.
-3. **Build it from the theme's colours,** with one soft light from above and a soft shadow under it when it stands on the ground. No shadow when it flies.
+3. **Build it from the theme's colours.** It may use the main colour if the main button still stands out beside it. Build it with one soft light from above and a soft shadow under it when it stands on the ground. No shadow when it flies.
 4. **Give it real details people know:** a ribbon, a tag, a fold, a handle. Plain blocks look unfinished.
 5. **Make it big.** In its main moment it fills 40 to 60% of the screen's height.
 6. **Keep it off the words.** On a wide screen it sits beside the words, or between two lines of the heading. On a tall screen it sits above or below them. On a phone turned sideways, words go on the left and the object on the right.
@@ -843,3 +1136,24 @@ A canvas shows still pictures. Draw each moment as its own screen, at desktop an
 **Wrong:** a shiny purple ball turning behind the headline of a school fees app.
 
 **Check:** once it is built, look at it at 390 by 844, 820 by 1180, 844 by 390 and 1440 by 900, with movement on and with reduced motion on. No words are covered, nothing goes off the side by accident, and it scrolls without stutter.
+
+## Before you show it
+
+Do this at the end of every page, before you say it is finished. Look at a picture of the page, not at the canvas you know by heart.
+
+1. **Take things out.** Go through the page and ask of each part: would anyone miss it? Remove what they wouldn't. If a screen only makes sense with a line of help text, fix the layout, then take the line out.
+2. **Write down the 5 biggest problems,** worst first. Look at what stands out, what is crowded and what is hard to read. Fix those before any small detail.
+3. **Count.** One headline weight, one icon set, one kind of main button, one corner family, and at most 5 colours besides the greys. A shade of a colour you already have doesn't count.
+4. **Try to break it.** See "Try it with hard, real things".
+5. **Use only the keyboard,** once it is built. You can reach everything in a sensible order, always see where you are, and leave every pop-up.
+6. **Change your mind halfway,** once it is built. Open and close every menu, drawer and pop-up 5 times, fast. It ends the way your last press said, and nothing jumps.
+7. **Load it slowly,** once it is built. Nothing jumps, and every moment says what is happening.
+8. **Look again with fresh eyes,** the next day if you can. You will see things you missed.
+
+Tell the person what you checked, and what you couldn't check. A still picture can't show how something feels.
+
+**Right:** "I checked both sizes and long names. The movement isn't tested, because this is only a drawing."
+
+**Wrong:** "Everything looks great and works perfectly."
+
+**Check:** you can name one thing you took out, and the 5 problems you fixed.
